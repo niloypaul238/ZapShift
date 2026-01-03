@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+.swiper-pagination-bullet {
+  background: #e5e7eb;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #22c55e;
+  width: 18px;
+  border-radius: 9999px;
+}
