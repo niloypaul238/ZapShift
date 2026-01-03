@@ -42,7 +42,7 @@ export default function CustomArrowSlider() {
         w-12 h-12 rounded-full bg-lime-100 flex items-center justify-center
         hover:bg-lime-200 transition"
                 >
-                    <GoArrowLeft />
+                    <GoArrowLeft className="text-black" />
                 </button>
 
                 <button
@@ -51,7 +51,7 @@ export default function CustomArrowSlider() {
         w-12 h-12 rounded-full bg-lime-100 flex items-center justify-center
         hover:bg-lime-200 transition"
                 >
-                    <GoArrowRight />
+                    <GoArrowRight className="text-black" />
                 </button>
 
                 <Swiper

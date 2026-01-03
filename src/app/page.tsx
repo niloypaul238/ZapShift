@@ -4,6 +4,7 @@ import Sliders from '@/app/ClientComponent/Slider'
 import Service from '@/app/ClientComponent/Service';
 import  Brand  from '@/app/ClientComponent/Brand';
 import CustomarSaying from '@/app/ClientComponent/CustomarSaying'
+import Footer from '@/app/ClientComponent/Footer'
 
 export default function Home() {
   // console.log([0]);
@@ -15,6 +16,7 @@ export default function Home() {
       <Service/>
       <Brand/>
       <CustomarSaying/>
+      <Footer/>
     </>  
   );
 }

@@ -8,7 +8,7 @@ const Brand = () => {
         <div className='w-10/12 mx-auto'>
             <div className=' my-16 border-b border-dashed pb-10 border-green-900 '>
                 <div className='text-center'>
-                    <h1 className='text-2xl mb-7'>We&apos;ve helped thousands of sales teams</h1>
+                    <h1 className='text-2xl mb-7 text-black font-semibold'>We&apos;ve helped thousands of sales teams</h1>
                     <div className='flex justify-between items-center'>
                         {
                             BrandLogo[0].map(iter => <img key={iter.id} src={`${iter.img}`} />)

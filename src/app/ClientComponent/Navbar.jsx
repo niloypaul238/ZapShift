@@ -11,8 +11,7 @@ const Navbar = () => {
     "Coverage",
     "About Us",
     "Pricing",
-    "Blog",
-    "Contact",
+    "Be a Rider"
   ];
 
   return (

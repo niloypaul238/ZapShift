@@ -54,9 +54,9 @@ const CustomarSaying = () => {
                                         <p className="text-gray-600 border-b border-dashed pb-4 mb-3 text-lg">{item.review}</p>
                                         <div className='flex gap-x-3 items-center'>
                                             <img className='h-10 rounded-full' src={item.user_photoURL} alt="" />
-                                            <div>
-                                                <p className='text-sm'>{item.userName}</p>
-                                                <p className='text-sm'>{item.review}</p>
+                                            <div  className='text-sm text-black'>
+                                                <p>{item.userName}</p>
+                                                <p >{item.review}</p>
                                             </div>
                                         </div>
                                     </div>
@@ -67,12 +67,12 @@ const CustomarSaying = () => {
 
 
                 </div>
-                <div className='mt-30'> 
+                <div className='mt-30 '> 
                     <div className="text-black flex flex-col justify-center mb-15 items-center">
                         <h1 className='text-4xl mb-4 '>Frequently Asked Question (FAQ)</h1>
                         <p className='text-gray-500'>Enhance posture, mobility, and well-being effortlessly with Posture Pro. Achieve proper alignment, reduce pain, and strengthen your body with ease!</p>
                     </div>
-                    <div>
+                    <div className='flex flex-col gap-y-3'>
                         <div className="collapse text-black border border-gray-300">
                             <input type="radio" name="my-accordion-1" defaultChecked />
                             <div className="collapse-title font-semibold">How do I create an account?</div>
@@ -87,6 +87,9 @@ const CustomarSaying = () => {
                             <input type="radio" name="my-accordion-1" />
                             <div className="collapse-title font-semibold">How do I update my profile information?</div>
                             <div className="collapse-content text-sm">Go to &quot;My Account&quot; settings and select &quot;Edit Profile&quot; to make changes.</div>
+                        </div>
+                        <div className=' text-center '>
+                            <button className='bg-yellow-600 px-4 py-2 text-xl  rounded'>See More FAQ’s</button>
                         </div>
                     </div>
                 </div>
