@@ -2,7 +2,7 @@ import React from 'react';
 
 const BeRider = () => {
     return (
-        <div className='w-11/12 mx-auto p-5'>
+        <div className='w-11/12 mx-auto px-10 py-6 rounded-2xl bg-white'>
             <div className='md:grid grid-cols-2 gap-x-3 text-black'>
                 <div className='col-span-2 md:col-span-1'>
                     <h1 className='text-4xl font-bold'>Be a Rider</h1>
@@ -29,7 +29,7 @@ const BeRider = () => {
                                 </div>
                                 <div className='flex gap-y-1 my-2 text-gray-500/80 flex-col'>
                                     <label htmlFor="" className='text-black'>Your Region</label>
-                                    <select defaultValue="Pick a color" className="select bg-gray-400/80 text-white border border-gray-400/80 w-full">
+                                    <select defaultValue="Pick a color" className="select bg-white  text-gray-500 border border-gray-400/80 w-full">
                                         <option disabled={true}>Select your Region</option>
                                         <option className=''>Crimson</option>
                                         <option className=''>Amber</option>
@@ -38,7 +38,7 @@ const BeRider = () => {
                                 </div>
                                 <div className='flex gap-y-1 my-2 text-gray-500/80 flex-col'>
                                     <label htmlFor="" className='text-black'>Your District</label>
-                                    <select defaultValue="Pick a color" className="select bg-gray-400/80 text-white border border-gray-400/80 w-full">
+                                    <select defaultValue="Pick a color" className="select bg-white  text-gray-500 border border-gray-400/80 w-full">
                                         <option disabled={true}>Select your District</option>
                                         <option className=''>Crimson</option>
                                         <option className=''>Amber</option>
